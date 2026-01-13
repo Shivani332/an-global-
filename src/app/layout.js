@@ -1,5 +1,11 @@
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
+import Hero from "../../components/Hero";
+import Header from "../../components/Header";
+import page from "./about/page";
+import Aboutmql from "./about/page";
+import Footer from "../../components/Footer";
+
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -20,9 +26,12 @@ export default function RootLayout({ children }) {
   return (
     <html lang="en">
       <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
+        className= ' antialiased'
       >
-        {children}
+        <Header />
+        <main>{children}</main>
+        <Footer/>
+        
       </body>
     </html>
   );
